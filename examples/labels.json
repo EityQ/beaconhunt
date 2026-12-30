@@ -1,0 +1,56 @@
+[
+  {
+    "src": "10.0.0.15",
+    "dst": "93.184.216.34",
+    "port": 443,
+    "label": "clean browsing (Poisson)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "140.82.121.6",
+    "port": 443,
+    "label": "clean browsing (Poisson)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "151.101.1.69",
+    "port": 443,
+    "label": "clean browsing (Poisson)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "142.250.74.14",
+    "port": 443,
+    "label": "clean browsing (Poisson)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "104.16.132.229",
+    "port": 443,
+    "label": "clean browsing (Poisson)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "185.220.101.4",
+    "port": 443,
+    "label": "fixed-interval beacon (60s)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "45.155.204.17",
+    "port": 8443,
+    "label": "jittered beacon (300s +/-30%)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "129.6.15.28",
+    "port": 123,
+    "label": "NTP polling (benign periodic)"
+  },
+  {
+    "src": "10.0.0.15",
+    "dst": "52.168.117.60",
+    "port": 443,
+    "label": "software update check (benign)"
+  }
+]
