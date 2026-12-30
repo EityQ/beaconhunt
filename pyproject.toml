@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beaconhunt"
+version = "0.1.0"
+description = "C2 beaconing detection via statistical analysis of connection timing: inter-arrival regularity, phase coherence, jitter estimation and payload-size regularity over CSV, JSONL and Zeek conn.log inputs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "EityQ" }]
+
+[project.scripts]
+beaconhunt = "beaconhunt.cli:main"
+
+[tool.setuptools]
+packages = ["beaconhunt"]
